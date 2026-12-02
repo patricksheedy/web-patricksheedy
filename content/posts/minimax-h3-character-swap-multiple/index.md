@@ -66,3 +66,16 @@ The SAM3 Track to Mask node has an object_indices setting for each person (0, 1,
 - Click the Run button
 
 If you only want to swap some of the tracked people, use the object_indices setting on each SAM3 Track to Mask node to pick which ones to use, and remove the unused subjects from the prompt.
+
+## YouTube Video
+
+<iframe 
+  width="560" 
+  height="315" 
+  src="https://www.youtube.com/embed/c6KT8OLkrP8"
+  title="YouTube video player" 
+  frameborder="0" 
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+  referrerpolicy="strict-origin-when-cross-origin" 
+  allowfullscreen>
+</iframe>
