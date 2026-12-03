@@ -8,6 +8,10 @@ description: "Automatically Blur Faces and License Plates with SAM 3 and ComfyUI
 
 In this guide you'll learn how to automatically blur faces, license plates, or anything else in a video using SAM 3 and ComfyUI. Type what you want to hide, SAM 3 detects and tracks it across every frame, and the workflow composites a blur over the top. No generation model is involved, so it runs quickly and the rest of your footage is left untouched.
 
+## New to ComfyUI?
+
+If you don't have ComfyUI installed yet, don't worry. Watch [this video](https://www.youtube.com/watch?v=wLhHFQyQyzg) to get it up and running in just a few minutes, then you can jump straight into this workflow.
+
 ## Instructions
 
 1. Make sure you are using a recent version of ComfyUI which has built in SAM 3 nodes.
