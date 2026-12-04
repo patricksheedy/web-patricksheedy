@@ -23,14 +23,6 @@ If you don't have ComfyUI installed yet, don't worry. Watch [this video](https:/
 1. Click the Run button, your video with a transparent background will be saved to the `output` folder.
 1. If you have any problems then leave a comment on the YouTube video and I can help you out.
 
-## Workflow
-
-* <a href="auto-background-removal.json" download="auto-background-removal.json">auto-background-removal.json</a>
-
-## Sample Input (optional)
-
-If you want to test with the same source video I used on YouTube then download [this video](https://www.pexels.com/video/person-having-a-interview-5442623/).
-
 ## Models
 
 <p style="margin-bottom: 4px;">Download this file:</p>
@@ -45,6 +37,14 @@ If you want to test with the same source video I used on YouTube then download [
 │   ├── 📂 checkpoints/
 │   │   └── sam3.1_multiplex_fp16.safetensors
 ```
+
+## Workflow
+
+* <a href="auto-background-removal.json" download="auto-background-removal.json">auto-background-removal.json</a>
+
+## Sample Input (optional)
+
+If you want to test with the same source video I used on YouTube then download [this video](https://www.pexels.com/video/person-having-a-interview-5442623/).
 
 ## Settings
 
